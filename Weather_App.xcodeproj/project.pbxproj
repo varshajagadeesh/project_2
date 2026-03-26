@@ -6,7 +6,14 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		C7B0338A2F4BEE7F003F5434 /* File.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7B033892F4BEE7F003F5434 /* File.swift */; };
+		C7B033922F4BEED6003F5434 /* WeatherAppView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7B033912F4BEED6003F5434 /* WeatherAppView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		C7B033892F4BEE7F003F5434 /* File.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = File.swift; sourceTree = "<group>"; };
+		C7B033912F4BEED6003F5434 /* WeatherAppView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherAppView.swift; sourceTree = "<group>"; };
 		C7BC7E522F48BAEE00808813 /* Weather_App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Weather_App.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -32,6 +39,8 @@
 		C7BC7E492F48BAEE00808813 = {
 			isa = PBXGroup;
 			children = (
+				C7B033912F4BEED6003F5434 /* WeatherAppView.swift */,
+				C7B033892F4BEE7F003F5434 /* File.swift */,
 				C7BC7E542F48BAEE00808813 /* Weather_App */,
 				C7BC7E532F48BAEE00808813 /* Products */,
 			);
@@ -119,6 +128,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				C7B0338A2F4BEE7F003F5434 /* File.swift in Sources */,
+				C7B033922F4BEED6003F5434 /* WeatherAppView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
